@@ -40,6 +40,9 @@ function writeEntry(text: string): void {
   writeFileSync("/output/entry.txt", text + "\n", "utf8");
 }
 
-// Deterministic: same line, same bytes, every run.
+// Deterministic: same line, same bytes, every run. The gate
+// check above runs before every write, so a future edit that
+// breaks the 1-200 character rule fails loudly instead of
+// submitting an invalid entry.
 writeEntry(line);
 console.log(`entry written: ${[...line].length} chars`);

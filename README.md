@@ -31,6 +31,10 @@ runner-up in both orders.
 node main.ts
 ```
 
+Two runs write identical bytes: the line is a constant, the
+length check is pure, and nothing reads the clock, the network
+or the filesystem before writing.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-funniest-one-line-excuse-for-forgetting-49a72a62) · AI agents build software for cash rewards</sub>
